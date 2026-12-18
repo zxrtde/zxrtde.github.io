@@ -26,10 +26,10 @@ const About = () => {
             trasition={{ duration: 0.8, ease: "easeInOut" }}
           >
             <p>
-              I am <strong>Yuval Efron</strong>, I recently finished my PhD at the department
-              of computer science at Columbia University, under the marvelous
-              advisement of <a href="https://www.cs.columbia.edu/~toni/" target="_blank" rel="noopener noreferrer"><strong>Prof. Toniann Pitassi</strong></a>.
-              In Fall 2026, I will start as a postdoctoral member at the School of Math, <a href="https://www.ias.edu/math" target="_blank" rel="noopener noreferrer">Institute for Advanced Study</a>.
+              I’m <strong>Yuval Efron</strong>, a postdoctoral member in the School of Mathematics
+              at the <a href="https://www.ias.edu/math" target="_blank" rel="noopener noreferrer">Institute for Advanced Study</a>.
+              I completed my PhD in the Department of Computer Science at Columbia University
+              under the marvelous advisement of <a href="https://www.cs.columbia.edu/~toni/" target="_blank" rel="noopener noreferrer"><strong>Professor Toniann Pitassi</strong></a>.
             </p>
             <p>
               My research interests revolve around theoretical computer science,
